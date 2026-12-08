@@ -1,5 +1,5 @@
 # 통계학입문 과제 2 — 단측 Z-가설검정 (Python 학생용)
-# 이름:신혜  학번:2026195155
+# 이름:신혜주  학번:2026195155
 # 목표: Z-검정, 임계값, p-value, if/else 판단, 기각역 그래프를 작성함
 # 실행 전: pip install numpy scipy matplotlib
 
